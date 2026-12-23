@@ -125,7 +125,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 用数据时请遵守所在地法律和平台条款，用到昵称、头像等个人信息时只留业务用得上的字段。
 
 <!-- ecosystem-shelf -->
-## Official EveryInfra Ecosystem (138 Platforms · 1,142 Structured APIs)
+## Official EveryInfra Ecosystem (156 Platforms · 1,595 Structured APIs)
 
 - **Cloud CLI** (no local Chrome/cookies): [`everyinfra/everyinfra-cli`](https://github.com/everyinfra/everyinfra-cli) (`npx @everyinfra/cli` · `uvx --from everyinfra-cli everyinfra`)
 - **Dify Marketplace Official Plugin**: [EveryInfra on Dify Marketplace](https://marketplace.dify.ai/plugins/everyinfra/everyinfra)
